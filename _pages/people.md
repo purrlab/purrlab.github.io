@@ -60,6 +60,7 @@ display_categories: [Current, Affiliated, Past]
 
 <h2>MSc students at ITU</h2>
 <ul>
+  <li>Alexander Winther Nielsen (fall 2026) - Active testing and fairness in medical imaging</li>
   <li>Anton K. Andersen (spring 2026) - ECG autoencoders </li>
   <li>Silke Bonnen (spring 2026, fall 2026) - Adenomyosis in ultrasound, transfer learning</li>
   <li>Jonathan Opitz (spring 2026) - Graph neural networks, protein coding</li> 
